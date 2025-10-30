@@ -1,0 +1,74 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables and local config
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build and distribution artifacts
+dist/
+dist-electron/
+build/
+out/
+release/
+app-release/
+*.asar
+
+# Electron-specific files
+*.db
+.DS_Store
+*.log
+*.pid
+*.seed
+*.tgz
+*.bak
+
+# OS-specific junk
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Editor & IDE folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Compiled output (for TS or bundlers)
+*.tsbuildinfo
+*.map
+*.lock
+coverage/
+.cache/
+.temp/
+tmp/
+logs/
+
+# Electron builder / packager outputs
+electron-build/
+*.dmg
+*.exe
+*.zip
+*.tar.gz
+*.snap
+
+# Testing
+jest-cache/
+jest-results.json
+coverage-final.json
+test-results.xml
+
+# Misc
+*.iml
+*.swp
+*.swo
